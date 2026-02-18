@@ -1,10 +1,12 @@
 # ANTEPROYECTO DE TRABAJO DE FIN DE CICLO (TFC)
 
 
+<p style="text-align:center;">
 <img width="507" height="226" alt="image" src="https://github.com/user-attachments/assets/d8b2c7a5-d4c4-430d-a631-a0b7f6f0608d" />
 
 
 <img width="626" height="526" alt="image" src="https://github.com/user-attachments/assets/f81f8d22-520e-43e4-8c97-d30340d66ed5" />
+</p>
 </br>
 
 
@@ -16,6 +18,7 @@ Realizado por:
 ***
 
 **Descripción del Proyecto:**
+
 Pixay es una plataforma web diseñada específicamente para la comunidad artística. El objetivo principal es crear un ecosistema dinámico donde artistas de diversas disciplinas (dibujo digital, fotografía, ilustración, etc.) puedan compartir su portfolio, interactuar con otros creadores y encontrar inspiración. La aplicación actúa como un punto de encuentro que combina las capacidades de un banco de imágenes con funciones sociales. 
 
 <img width="886" height="587" alt="image" src="https://github.com/user-attachments/assets/381ec1f4-e489-46eb-bd5b-249a9776409e" />
@@ -23,6 +26,7 @@ Pixay es una plataforma web diseñada específicamente para la comunidad artíst
 ***
 
 **Funcionalidades Principales**
+
 * **Interacción Social (Chat por publicaciones)**: Los usuarios pueden entablar conversaciones directas con otros artistas en sus obras, fomentando el feedback y la colaboración.
 * **Gestión de Perfil Artístico:** Herramientas para que cada usuario se dé a conocer mediante una biografía personalizada y una galería de publicaciones propia.
 * **Exploración Creativa (Scroll Infinito):** Una página principal diseñada para la búsqueda de inspiración constante mediante la carga dinámica de contenido.
@@ -31,6 +35,7 @@ Pixay es una plataforma web diseñada específicamente para la comunidad artíst
 ***
 
 **Tecnologías Utilizadas**
+
 El proyecto se desarrolla bajo una arquitectura robusta basada en el ecosistema Java, asegurando escalabilidad y mantenimiento:
 Área | Tecnología | Descripción
 -- | -- | --
