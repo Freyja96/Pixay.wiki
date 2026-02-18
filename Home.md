@@ -1,11 +1,10 @@
 # TRABAJO DE FIN DE CICLO (TFC) - Pixay
 
-<center>
-<img width="507" height="226" alt="image" src="https://github.com/user-attachments/assets/d8b2c7a5-d4c4-430d-a631-a0b7f6f0608d" />
-</center>
-<center>
-<img width="626" height="526" alt="image" src="https://github.com/user-attachments/assets/f81f8d22-520e-43e4-8c97-d30340d66ed5" />
-</center>
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/d8b2c7a5-d4c4-430d-a631-a0b7f6f0608d" />
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/f81f8d22-520e-43e4-8c97-d30340d66ed5" />
+
 
 
 Realizado por:
