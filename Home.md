@@ -1,4 +1,4 @@
-# ANTEPROYECTO DE TRABAJO DE FIN DE CICLO (TFC)
+# TRABAJO DE FIN DE CICLO (TFC) - Pixay
 
 <center>
 <img width="507" height="226" alt="image" src="https://github.com/user-attachments/assets/d8b2c7a5-d4c4-430d-a631-a0b7f6f0608d" />
@@ -42,3 +42,18 @@ Framework | Spring Boot | Gestión de arquitectura MVC para vistas y REST   API 
 Persistencia | Spring Data JPA | Gestión del acceso a datos y mapeo objeto-relacional   (ORM).
 Base de Datos | H2 Database | Base de datos relacional (utilizada en entornos de   desarrollo y pruebas).
 Frontend | HTML5, CSS3, JS | Tecnologías estándar para la interfaz de usuario y   dinamismo.
+
+***
+
+**Control de Versiones y Despliegue**
+
+**_Publicación en GitHub_**
+
+El ciclo de vida del desarrollo se gestionará mediante **Git**, con un repositorio alojado en **GitHub**. Se seguirá una metodología de ramas (branching) para asegurar la integridad del código principal y facilitar la colaboración entre los miembros del equipo.
+
+
+**_Opciones de Despliegue_**
+
+Para la puesta en producción y presentación del proyecto, se contemplan las siguientes alternativas de despliegue:
+1. **Railway:** Para el despliegue automático del servicio backend y la API.
+2. **GitHub Pages:** Para la documentación técnica del proyecto.
